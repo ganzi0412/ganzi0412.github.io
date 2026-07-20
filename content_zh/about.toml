@@ -1,21 +1,8 @@
 type = "about"
 title = "关于我"
 
-[profile]
-research_interests = [
-  "AI 智能体安全",
-  "长期记忆",
-  "多智能体系统"
-]
-
 [[sections]]
 id = "about"
 type = "markdown"
 source = "bio.md"
 title = "关于我"
-
-[[sections]]
-id = "news"
-type = "list"
-title = "近期工作"
-source = "news.toml"

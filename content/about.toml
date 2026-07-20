@@ -1,21 +1,8 @@
 type = "about"
 title = "About"
 
-[profile]
-research_interests = [
-  "AI Agent Security",
-  "Long-Term Memory",
-  "Multi-Agent Systems"
-]
-
 [[sections]]
 id = "about"
 type = "markdown"
 source = "bio.md"
 title = "About"
-
-[[sections]]
-id = "news"
-type = "list"
-title = "Now"
-source = "news.toml"
