@@ -2,17 +2,26 @@
   <img src="./logo.png" alt="PRISM Logo" height="100"/>
 </div>
 
-# PRISM
+# imganzi homepage
 
-**English** · [中文](README_cn.md) · [Demo](https://prism-demo.pages.dev)  · [Changelog](CHANGELOG.md)
+Personal homepage for **imganzi**, focused on secure and reliable AI agent systems. The site is bilingual, statically exported, and deployed from configuration-driven content.
 
-**If you like this project, please give it a star ⭐️**
+Built with [PRISM](https://github.com/xyjoey/PRISM), an MIT-licensed academic homepage template based on Next.js, Tailwind CSS, and TypeScript. The upstream template history and attribution are preserved in this repository.
 
-PRISM stands for **P**ortfolio & **R**esearch **I**nterface **S**ite **M**aker. It is a modern, configurable, and high-performance personal website template built with Next.js, Tailwind CSS, and TypeScript. It is designed for researchers, developers, and academics to showcase their work, publications, and portfolio with ease.
+## Local development
 
-Feel free to customize your own version of PRISM with coding agents.
+```bash
+npm install
+npm run dev
+```
 
-![PRISM Preview](screenshot.png)
+Open [http://localhost:3000](http://localhost:3000). Run `npm run build` to generate a deployable static site in `out/`.
+
+Homepage content lives in `content/`, with Chinese translations in `content_zh/`. Update `content/config.toml` and `content/bio.md` to maintain the public profile.
+
+---
+
+## PRISM reference
 
 ## ✨ Features
 

@@ -1,0 +1,24 @@
+type = "card"
+title = "项目"
+description = "正在推进的系统与研究方向。"
+
+[[items]]
+title = "面向安全 AI 智能体的记忆系统"
+subtitle = "研究系统"
+date = "进行中"
+content = "一个模块化研究代码库，用于探索安全智能体记忆、运行时授权、工具权限，以及跨智能体框架的对抗评估。"
+tags = ["智能体安全", "记忆", "Python"]
+
+[[items]]
+title = "GPTSwarm 安全与记忆扩展"
+subtitle = "多智能体研究"
+date = "进行中"
+content = "为图结构语言智能体系统连接记忆、安全运行时、攻击模型与可复现基准适配器。基于 [GPTSwarm](https://github.com/metauto-ai/GPTSwarm) 构建。"
+tags = ["多智能体系统", "大语言模型", "评估"]
+
+[[items]]
+title = "Research Assistant"
+subtitle = "Python 开源项目"
+date = "开源"
+content = "一个已获得 100+ GitHub Stars 的研究助手项目。[查看代码仓库](https://github.com/ganzi0412/Research-Assistant)。"
+tags = ["研究工具", "Python", "开源"]

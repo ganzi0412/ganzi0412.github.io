@@ -1,3 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="32" height="32">
-  <text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" font-size="80">💪</text>
-</svg> 
+  <rect width="100" height="100" rx="24" fill="#1e293b"/>
+  <circle cx="72" cy="28" r="9" fill="#d4a562"/>
+  <path d="M45 31h13v13H45zm0 20h13v31H45z" fill="#fff"/>
+</svg>

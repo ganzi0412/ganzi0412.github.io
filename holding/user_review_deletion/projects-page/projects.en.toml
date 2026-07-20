@@ -1,0 +1,24 @@
+type = "card"
+title = "Projects"
+description = "Selected systems and research directions I am actively developing."
+
+[[items]]
+title = "Memory for Safer AI Agents"
+subtitle = "Research system"
+date = "Current"
+content = "A modular research codebase for studying secure agent memory, runtime authorization, tool permissions, and adversarial evaluation across agent frameworks."
+tags = ["Agent Security", "Memory", "Python"]
+
+[[items]]
+title = "GPTSwarm Security & Memory"
+subtitle = "Multi-agent research"
+date = "Current"
+content = "Extensions to graph-based language-agent systems that connect memory, security runtimes, attack models, and reproducible benchmark adapters. Built on [GPTSwarm](https://github.com/metauto-ai/GPTSwarm)."
+tags = ["Multi-Agent Systems", "LLM", "Evaluation"]
+
+[[items]]
+title = "Research Assistant"
+subtitle = "Open-source Python project"
+date = "Open source"
+content = "A community-used research assistant project with 100+ GitHub stars. [View the repository](https://github.com/ganzi0412/Research-Assistant)."
+tags = ["Research Tools", "Python", "Open Source"]

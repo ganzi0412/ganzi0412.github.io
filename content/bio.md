@@ -1,5 +1,5 @@
-I am a PhD student at the School of Science, University of Example, advised by [Prof. Advisor One](https://example.com) and [Dr. Advisor Two](https://example.com).
+I am a master's student in the Class of 2025 at the [School of Cyber Science and Engineering, Southeast University](https://cyber.seu.edu.cn/wa_en/).
 
-Prior to this, I obtained a BSc degree with First Class Honours in Natural Science from the University of Example.
+My interests center on **AI agent security**, long-term memory, and multi-agent systems. I am currently exploring how agents can retain useful experience without carrying forward unsafe instructions, and how authorization constraints can follow tool calls through an execution graph.
 
-My current research focuses on investigating the mathematical principles of natural philosophy.
+I enjoy turning research ideas into explicit, inspectable systems and reproducible evaluations. You can follow the work and source code on [GitHub](https://github.com/ganzi0412).
